@@ -1,0 +1,19 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+GET https://localhost:7100
+
+###
+GET https://localhost:7100/games
+
+### 
+GET https://localhost:7100/games/1
+
+###
+
+POST https://localhost:7100/games
+Content-Type: application/json
+{
+  "name": "WWE",
+  "genre": "Fight",
+  "price": 59.99,
+  "releaseDate": "2005-10-20"
+}
